@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block title %} ABout {% endblock %}
+{% block content %}
+<h3>About</h3>
+<p>Content about page</p>
+<ul>
+    {% for i in data %}
+        <li>{{i}}</li>
+    {% endfor %}
+</ul>
+{% endblock %}
